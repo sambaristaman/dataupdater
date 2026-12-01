@@ -378,11 +378,6 @@
     "last_updated": "ennead.cc",
     "items": [
       {
-        "label": "Stress Block Smashing Project",
-        "link": null,
-        "info": "<t:1795140000:d> \u2192 <t:1795982399:d> (ends <t:1795982399:R>)"
-      },
-      {
         "label": "Frames of Fierce Splendor",
         "link": null,
         "info": "<t:1795744800:d> \u2192 <t:1796587199:d> (ends <t:1796587199:R>)"
@@ -568,6 +563,11 @@
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
+        "label": "Season of Wariness",
+        "link": "https://endfield.wiki.gg/wiki/Season_of_Wariness",
+        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
         "label": "RISE! MEGA ARENA!",
         "link": "https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
@@ -575,11 +575,6 @@
       {
         "label": "Lucky Carrot's Games of Wonder",
         "link": "https://endfield.wiki.gg/wiki/Lucky_Carrot's_Games_of_Wonder",
-        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
-        "label": "Season of Wariness",
-        "link": "https://endfield.wiki.gg/wiki/Season_of_Wariness",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       }
     ]
@@ -637,24 +632,29 @@
     "last_updated": "neverness-to-everness.fandom.com",
     "items": [
       {
-        "label": "Android Dreams",
-        "link": "https://neverness-to-everness.fandom.com/wiki/Android_Dreams/2026-11-11",
-        "info": "<t:1794366000:d> \u2192 <t:1796162399:d> (ends <t:1796162399:R>) \u00b7 S: Elyms"
-      },
-      {
-        "label": "Before the Dawn",
-        "link": "https://neverness-to-everness.fandom.com/wiki/Before_the_Dawn/2026-11-11",
-        "info": "<t:1794366000:d> \u2192 <t:1796162399:d> (ends <t:1796162399:R>) \u00b7 S: Shinku"
-      },
-      {
         "label": "Echo Special",
         "link": "https://neverness-to-everness.fandom.com/wiki/Echo_Special/2026-11-11",
         "info": "<t:1794366000:d> \u2192 <t:1796162399:d> (ends <t:1796162399:R>) \u00b7 S: Echoes on Hold"
       },
       {
+        "label": "Resolve Special",
+        "link": "https://neverness-to-everness.fandom.com/wiki/Resolve_Special/2026-11-11",
+        "info": "<t:1794366000:d> \u2192 <t:1796162399:d> (ends <t:1796162399:R>) \u00b7 S: Blushing Mirage"
+      },
+      {
         "label": "Offline Equations",
         "link": "https://neverness-to-everness.fandom.com/wiki/Offline_Equations/2026-12-02",
         "info": "<t:1796180400:d> \u2192 <t:1797976799:d> (ends <t:1797976799:R>) \u00b7 S: Exe"
+      },
+      {
+        "label": "Pursuit Special",
+        "link": "https://neverness-to-everness.fandom.com/wiki/Pursuit_Special/2026-12-02",
+        "info": "<t:1796180400:d> \u2192 <t:1797976799:d> (ends <t:1797976799:R>) \u00b7 S: What's Desired"
+      },
+      {
+        "label": "Encryption Special",
+        "link": "https://neverness-to-everness.fandom.com/wiki/Encryption_Special/2026-12-02",
+        "info": "<t:1796180400:d> \u2192 <t:1797976799:d> (ends <t:1797976799:R>) \u00b7 S: Dotted Horizon"
       }
     ]
   },
