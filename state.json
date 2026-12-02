@@ -563,11 +563,6 @@
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "Season of Wariness",
-        "link": "https://endfield.wiki.gg/wiki/Season_of_Wariness",
-        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
         "label": "RISE! MEGA ARENA!",
         "link": "https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
@@ -576,6 +571,16 @@
         "label": "Lucky Carrot's Games of Wonder",
         "link": "https://endfield.wiki.gg/wiki/Lucky_Carrot's_Games_of_Wonder",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
+        "label": "Season of Wariness",
+        "link": "https://endfield.wiki.gg/wiki/Season_of_Wariness",
+        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
+        "label": "Endmin! Let's Sort the Prezzies!",
+        "link": "https://endfield.wiki.gg/wiki/Endmin!_Let's_Sort_the_Prezzies!",
+        "info": "<t:1797969600:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       }
     ]
   },
@@ -626,21 +631,27 @@
   },
   "nte::events": {
     "last_updated": "nte.perfectworld.com",
-    "items": []
+    "items": [
+      {
+        "label": "Tycoon's Deck",
+        "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
+        "info": "<t:1796180400:d> \u2192 <t:1797976740:d> (ends <t:1797976740:R>)"
+      },
+      {
+        "label": "Fons Rush",
+        "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
+        "info": "<t:1796590800:d> \u2192 <t:1797195540:d> (ends <t:1797195540:R>)"
+      },
+      {
+        "label": "Magic Lucky Flip",
+        "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
+        "info": "<t:1796850000:d> \u2192 <t:1797976740:d> (ends <t:1797976740:R>)"
+      }
+    ]
   },
   "nte::gacha": {
     "last_updated": "neverness-to-everness.fandom.com",
     "items": [
-      {
-        "label": "Echo Special",
-        "link": "https://neverness-to-everness.fandom.com/wiki/Echo_Special/2026-11-11",
-        "info": "<t:1794366000:d> \u2192 <t:1796162399:d> (ends <t:1796162399:R>) \u00b7 S: Echoes on Hold"
-      },
-      {
-        "label": "Resolve Special",
-        "link": "https://neverness-to-everness.fandom.com/wiki/Resolve_Special/2026-11-11",
-        "info": "<t:1794366000:d> \u2192 <t:1796162399:d> (ends <t:1796162399:R>) \u00b7 S: Blushing Mirage"
-      },
       {
         "label": "Offline Equations",
         "link": "https://neverness-to-everness.fandom.com/wiki/Offline_Equations/2026-12-02",
