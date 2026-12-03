@@ -433,36 +433,6 @@
     "last_updated": "wutheringwaves.fandom.com",
     "items": [
       {
-        "label": "Bloom of Yesterday's Dreamsoil",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1794452400:d> \u2192 <t:1796263140:d> (ends <t:1796263140:R>) \u00b7 5\u2605 Lily \u00b7 4\u2605 Aalto, Youhu, Yangyang"
-      },
-      {
-        "label": "Absolute Pulsation: Lullaby",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1794452400:d> \u2192 <t:1796263140:d> (ends <t:1796263140:R>) \u00b7 5\u2605 Lullaby \u00b7 4\u2605 Cadenza, Celestial Spiral, Comet Flare"
-      },
-      {
-        "label": "When the Runes Glitter",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1794452400:d> \u2192 <t:1796263140:d> (ends <t:1796263140:R>) \u00b7 5\u2605 Sigrika \u00b7 4\u2605 Aalto, Youhu, Yangyang"
-      },
-      {
-        "label": "Wanderer Knows No Far and Near",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1794452400:d> \u2192 <t:1796263140:d> (ends <t:1796263140:R>) \u00b7 5\u2605 Qiuyuan \u00b7 4\u2605 Aalto, Youhu, Yangyang"
-      },
-      {
-        "label": "Absolute Pulsation: Solsworn Ciphers",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1794452400:d> \u2192 <t:1796263140:d> (ends <t:1796263140:R>) \u00b7 5\u2605 Solsworn Ciphers \u00b7 4\u2605 Cadenza, Celestial Spiral, Comet Flare"
-      },
-      {
-        "label": "Absolute Pulsation: Emerald Sentence",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1794452400:d> \u2192 <t:1796263140:d> (ends <t:1796263140:R>) \u00b7 5\u2605 Emerald Sentence \u00b7 4\u2605 Cadenza, Celestial Spiral, Comet Flare"
-      },
-      {
         "label": "Voices on Azure Feathers",
         "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
         "info": "<t:1796263200:d> \u2192 <t:1797796740:d> (ends <t:1797796740:R>) \u00b7 5\u2605 Yangyang: Xuanling \u00b7 4\u2605 Baizhi, Danjin, Yuanwu"
@@ -498,29 +468,19 @@
     "last_updated": "ennead.cc",
     "items": [
       {
-        "label": "Event Warp: Silver Wolf LV.999, Sparxie, Yao Guang",
-        "link": null,
-        "info": "<t:1794362400:d> \u2192 <t:1796209140:d> (ends <t:1796209140:R>) \u00b7 5\u2605 Silver Wolf LV.999, Sparxie, Yao Guang \u00b7 4\u2605 Asta, Lynx, Yukong"
-      },
-      {
-        "label": "Light Cone Warp: Welcome to the Cosmic City, Dazzled by a Flowery World, When She Decided to See",
-        "link": null,
-        "info": "<t:1794362400:d> \u2192 <t:1796209140:d> (ends <t:1796209140:R>) \u00b7 5\u2605 Welcome to the Cosmic City, Dazzled by a Flowery World, When She Decided to See \u00b7 4\u2605 Trend of the Universal Market, Geniuses' Repose, Shadowed by Night"
-      },
-      {
         "label": "Event Warp: Aeon \u2605 Aha",
         "link": null,
         "info": "<t:1794362400:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Aeon \u2605 Aha \u00b7 4\u2605 Asta, Lynx, Yukong"
       },
       {
-        "label": "Light Cone Warp: Upon the First Echo of \"Aha\"",
-        "link": null,
-        "info": "<t:1794362400:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Upon the First Echo of \"Aha\" \u00b7 4\u2605 Trend of the Universal Market, Geniuses' Repose, Shadowed by Night"
-      },
-      {
         "label": "Event Warp: Acheron, Dan Heng \u2022 Imbibitor Lunae, Jing Yuan",
         "link": null,
         "info": "<t:1796209200:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Acheron, Dan Heng \u2022 Imbibitor Lunae, Jing Yuan \u00b7 4\u2605 Asta, Lynx, Yukong"
+      },
+      {
+        "label": "Light Cone Warp: Upon the First Echo of \"Aha\"",
+        "link": null,
+        "info": "<t:1794362400:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Upon the First Echo of \"Aha\" \u00b7 4\u2605 Trend of the Universal Market, Geniuses' Repose, Shadowed by Night"
       },
       {
         "label": "Light Cone Warp: Along the Passing Shore, Brighter Than the Sun, Before Dawn",
@@ -532,6 +492,11 @@
   "arknights-endfield::events": {
     "last_updated": "endfield.wiki.gg",
     "items": [
+      {
+        "label": "Monumental Revelation: Tyranny",
+        "link": "https://endfield.wiki.gg/wiki/Monumental_Revelation:_Tyranny",
+        "info": "<t:1796155200:d> \u2192 <t:1796731200:d> (ends <t:1796731200:R>)"
+      },
       {
         "label": "Season of Scattering",
         "link": "https://endfield.wiki.gg/wiki/Season_of_Scattering",
