@@ -263,11 +263,6 @@
     "last_updated": "ennead.cc",
     "items": [
       {
-        "label": "Planar Fissure",
-        "link": null,
-        "info": "<t:1795402800:d> \u2192 <t:1796612399:d> (ends <t:1796612399:R>)"
-      },
-      {
         "label": "The Fluffy Movie: Overheated",
         "link": null,
         "info": "<t:1794193200:d> \u2192 <t:1797969599:d> (ends <t:1797969599:R>)"
@@ -378,14 +373,9 @@
     "last_updated": "ennead.cc",
     "items": [
       {
-        "label": "Frames of Fierce Splendor",
+        "label": "Ley Line Overflow",
         "link": null,
-        "info": "<t:1795744800:d> \u2192 <t:1796587199:d> (ends <t:1796587199:R>)"
-      },
-      {
-        "label": "Heated Battle Mode: Sprinting Stratagems",
-        "link": null,
-        "info": "<t:1795226400:d> \u2192 <t:1796587199:d> (ends <t:1796587199:R>)"
+        "info": "<t:1796587200:d> \u2192 <t:1797191999:d> (ends <t:1797191999:R>)"
       },
       {
         "label": "Stygian Onslaught",
@@ -598,14 +588,14 @@
     "last_updated": "nte.perfectworld.com",
     "items": [
       {
-        "label": "Tycoon's Deck",
-        "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
-        "info": "<t:1796180400:d> \u2192 <t:1797976740:d> (ends <t:1797976740:R>)"
-      },
-      {
         "label": "Fons Rush",
         "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
         "info": "<t:1796590800:d> \u2192 <t:1797195540:d> (ends <t:1797195540:R>)"
+      },
+      {
+        "label": "Tycoon's Deck",
+        "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
+        "info": "<t:1796180400:d> \u2192 <t:1797976740:d> (ends <t:1797976740:R>)"
       },
       {
         "label": "Magic Lucky Flip",
