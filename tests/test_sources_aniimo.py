@@ -79,6 +79,41 @@ def test_aniimo_uses_opening_time_blocks():
     assert aniimo.aniimo_parse_events(content(100198)) == []
 
 
+def test_aniimo_month_name_format_100386():
+    # Dec 2026 notices: 'Aniimo-Americas: December 18, 2026, 10:00 – March 4, 2027, 07:59 (UTC-4)'
+    items = by_label(aniimo.aniimo_parse_events(content(100386)))
+    t = items["Legendary Aniimo: Tempestra"]
+    assert t.start == parse_local("2026/12/18 10:00", -4)
+    assert t.end == parse_local("2027/03/04 07:59", -4)
+    v = items["Vein Abundance"]
+    assert v.start == parse_local("2026/12/11 04:00", -4)
+    assert v.end == parse_local("2027/01/18 03:59", -4)
+
+
+def test_aniimo_after_update_start_is_open_100386():
+    items = by_label(aniimo.aniimo_parse_events(content(100386)))
+    o = items["Overture of Singing Sea"]
+    assert o.start is None
+    assert o.end == parse_local("2027/01/20 19:59", -4)
+    assert not any("Permanently" in k for k in items)
+
+
+def test_aniimo_quoted_tilde_format_100298():
+    # Nov 2026 notices: '"Aniimo-Americas" 2026/11/16 04:00 ~ 2026/11/23 03:59 UTC-4'
+    items = by_label(aniimo.aniimo_parse_events(content(100298)))
+    p1 = items["Prismana Snapshots: Phase 1"]
+    assert p1.start is None
+    assert p1.end == parse_local("2026/11/16 03:59", -4)
+    p2 = items["Prismana Snapshots: Phase 2"]
+    assert p2.start == parse_local("2026/11/16 04:00", -4)
+    assert p2.end == parse_local("2026/11/23 03:59", -4)
+
+
+def test_aniimo_start_only_after_update_skipped():
+    html = "<p>Foo</p><p>[Event Period]</p><p>Aniimo-Europe: After the update (UTC+0)</p>"
+    assert aniimo.aniimo_parse_events(html) == []
+
+
 def test_aniimo_events_filters_update_notices(monkeypatch):
     listing = json.loads((FIX / "news" / "aniimo_list.json").read_text(encoding="utf-8"))["data"]["list"]
     fetched = []
