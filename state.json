@@ -628,9 +628,39 @@
     "last_updated": "aniimo.com",
     "items": [
       {
-        "label": "Legendary Aniimo \"\"Irisalis\"\" Debuts",
-        "link": "https://aniimo.com/en/newslist/detail/100145",
-        "info": "<t:1790344800:d> \u2192 <t:1796860740:d> (ends <t:1796860740:R>)"
+        "label": "\"Fantasy Resonance\"",
+        "link": "https://aniimo.com/en/newslist/detail/100312",
+        "info": "until <t:1797494340:d> (ends <t:1797494340:R>)"
+      },
+      {
+        "label": "Home Season Update",
+        "link": "https://aniimo.com/en/newslist/detail/100386",
+        "info": "until <t:1800489540:d> (ends <t:1800489540:R>)"
+      },
+      {
+        "label": "Season 2: Echoes of the Singing Sea, Part I",
+        "link": "https://aniimo.com/en/newslist/detail/100386",
+        "info": "until <t:1800489540:d> (ends <t:1800489540:R>)"
+      },
+      {
+        "label": "Overture of Singing Sea",
+        "link": "https://aniimo.com/en/newslist/detail/100386",
+        "info": "until <t:1800489540:d> (ends <t:1800489540:R>)"
+      },
+      {
+        "label": "Vein Abundance",
+        "link": "https://aniimo.com/en/newslist/detail/100386",
+        "info": "<t:1796976000:d> \u2192 <t:1800259140:d> (ends <t:1800259140:R>)"
+      },
+      {
+        "label": "Legendary Aniimo: Tempestra",
+        "link": "https://aniimo.com/en/newslist/detail/100386",
+        "info": "<t:1797602400:d> \u2192 <t:1804161540:d> (ends <t:1804161540:R>)"
+      },
+      {
+        "label": "Starfrost Wishes",
+        "link": "https://aniimo.com/en/newslist/detail/100386",
+        "info": "<t:1797602400:d> \u2192 <t:1800489540:d> (ends <t:1800489540:R>)"
       }
     ]
   }
