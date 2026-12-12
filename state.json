@@ -476,6 +476,26 @@
         "label": "Light Cone Warp: Along the Passing Shore, Brighter Than the Sun, Before Dawn",
         "link": null,
         "info": "<t:1796209200:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Along the Passing Shore, Brighter Than the Sun, Before Dawn \u00b7 4\u2605 Trend of the Universal Market, Geniuses' Repose, Shadowed by Night"
+      },
+      {
+        "label": "Event Warp: Ellen, Astra Yao",
+        "link": null,
+        "info": "<t:1797991200:d> \u2192 <t:1801425540:d> (ends <t:1801425540:R>) \u00b7 5\u2605 Ellen, Astra Yao \u00b7 4\u2605 Natasha, Pela, Hanya"
+      },
+      {
+        "label": "Event Warp: Robin \u2022 Summeretto",
+        "link": null,
+        "info": "<t:1797991200:d> \u2192 <t:1799837940:d> (ends <t:1799837940:R>) \u00b7 5\u2605 Robin \u2022 Summeretto \u00b7 4\u2605 Natasha, Pela, Hanya"
+      },
+      {
+        "label": "Light Cone Warp: Rise and Sing",
+        "link": null,
+        "info": "<t:1797991200:d> \u2192 <t:1799837940:d> (ends <t:1799837940:R>) \u00b7 5\u2605 Rise and Sing \u00b7 4\u2605 Make the World Clamor, Resolution Shines As Pearls of Sweat, Concert for Two"
+      },
+      {
+        "label": "Light Cone Warp: No Shifts on Rainy Days, Shine Bright Like Her",
+        "link": null,
+        "info": "<t:1797991200:d> \u2192 <t:1801425540:d> (ends <t:1801425540:R>) \u00b7 5\u2605 No Shifts on Rainy Days, Shine Bright Like Her \u00b7 4\u2605 Make the World Clamor, Resolution Shines As Pearls of Sweat, Concert for Two"
       }
     ]
   },
@@ -633,6 +653,11 @@
         "info": "until <t:1797494340:d> (ends <t:1797494340:R>)"
       },
       {
+        "label": "Vein Abundance",
+        "link": "https://aniimo.com/en/newslist/detail/100386",
+        "info": "<t:1796976000:d> \u2192 <t:1800259140:d> (ends <t:1800259140:R>)"
+      },
+      {
         "label": "Home Season Update",
         "link": "https://aniimo.com/en/newslist/detail/100386",
         "info": "until <t:1800489540:d> (ends <t:1800489540:R>)"
@@ -646,11 +671,6 @@
         "label": "Overture of Singing Sea",
         "link": "https://aniimo.com/en/newslist/detail/100386",
         "info": "until <t:1800489540:d> (ends <t:1800489540:R>)"
-      },
-      {
-        "label": "Vein Abundance",
-        "link": "https://aniimo.com/en/newslist/detail/100386",
-        "info": "<t:1796976000:d> \u2192 <t:1800259140:d> (ends <t:1800259140:R>)"
       },
       {
         "label": "Legendary Aniimo: Tempestra",
