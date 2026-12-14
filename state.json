@@ -373,11 +373,6 @@
     "last_updated": "ennead.cc",
     "items": [
       {
-        "label": "Ley Line Overflow",
-        "link": null,
-        "info": "<t:1796587200:d> \u2192 <t:1797191999:d> (ends <t:1797191999:R>)"
-      },
-      {
         "label": "Stygian Onslaught",
         "link": null,
         "info": "<t:1794362400:d> \u2192 <t:1797278399:d> (ends <t:1797278399:R>)"
@@ -607,11 +602,6 @@
   "nte::events": {
     "last_updated": "nte.perfectworld.com",
     "items": [
-      {
-        "label": "Fons Rush",
-        "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
-        "info": "<t:1796590800:d> \u2192 <t:1797195540:d> (ends <t:1797195540:R>)"
-      },
       {
         "label": "Tycoon's Deck",
         "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
