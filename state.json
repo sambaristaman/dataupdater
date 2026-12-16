@@ -373,14 +373,9 @@
     "last_updated": "ennead.cc",
     "items": [
       {
-        "label": "The Grand Defense: Defy the Unjust Judgment",
+        "label": "The Forge Realm's Temper: Game of Wits",
         "link": null,
-        "info": "<t:1793746800:d> \u2192 <t:1797375600:d> (ends <t:1797375600:R>)"
-      },
-      {
-        "label": "The Forge Realm's Temper: Endless Swarm",
-        "link": null,
-        "info": "<t:1793746800:d> \u2192 <t:1797375600:d> (ends <t:1797375600:R>)"
+        "info": "<t:1797375600:d> \u2192 <t:1801004400:d> (ends <t:1801004400:R>)"
       }
     ]
   },
@@ -388,24 +383,19 @@
     "last_updated": "ennead.cc",
     "items": [
       {
-        "label": "Character Event Wish: Zibai",
+        "label": "Character Event Wish: Anastasya",
         "link": null,
-        "info": "<t:1795514400:d> \u2192 <t:1797317999:d> (ends <t:1797317999:R>) \u00b7 5\u2605 Zibai \u00b7 4\u2605 Illuga, Aino, Ningguang"
+        "info": "<t:1797375600:d> \u2192 <t:1799143140:d> (ends <t:1799143140:R>) \u00b7 5\u2605 Anastasya \u00b7 4\u2605 Alyosha, Layla, Sucrose"
       },
       {
-        "label": "Character Event Wish 2: Linnea",
+        "label": "Character Event Wish 2: Danica",
         "link": null,
-        "info": "<t:1795514400:d> \u2192 <t:1797317999:d> (ends <t:1797317999:R>) \u00b7 5\u2605 Linnea \u00b7 4\u2605 Illuga, Aino, Ningguang"
+        "info": "<t:1797375600:d> \u2192 <t:1799143140:d> (ends <t:1799143140:R>) \u00b7 5\u2605 Danica \u00b7 4\u2605 Alyosha, Layla, Sucrose"
       },
       {
-        "label": "Weapon Event Wish: Lightbearing Moonshard, Golden Frostbound Oath",
+        "label": "Weapon Event Wish: Silverdawn, Torrents of Spring",
         "link": null,
-        "info": "<t:1795514400:d> \u2192 <t:1797317999:d> (ends <t:1797317999:R>) \u00b7 5\u2605 Lightbearing Moonshard, Golden Frostbound Oath \u00b7 4\u2605 Portable Power Saw, Range Gauge, Sacrificial Sword, Favonius Lance, Eye of Perception"
-      },
-      {
-        "label": "Chronicled Wish / Lightrace Wish: Varesa, Chasca, Xilonen, Mualani, Kinich, Vivid Notions, Astral Vulture's Crimson Plumage, Peak Patrol Song, Surf's Up, Fang of the Mountain King",
-        "link": null,
-        "info": "<t:1795514400:d> \u2192 <t:1797317999:d> (ends <t:1797317999:R>) \u00b7 5\u2605 Varesa, Chasca, Xilonen, Mualani, Kinich, Vivid Notions, Astral Vulture's Crimson Plumage, Peak Patrol Song, Surf's Up, Fang of the Mountain King"
+        "info": "<t:1797375600:d> \u2192 <t:1799143140:d> (ends <t:1799143140:R>) \u00b7 5\u2605 Silverdawn, Torrents of Spring \u00b7 4\u2605 Breezeborne Refrain, Lion's Roar, Rainslasher, Favonius Lance, Sacrificial Fragments"
       }
     ]
   },
@@ -493,29 +483,9 @@
     "last_updated": "endfield.wiki.gg",
     "items": [
       {
-        "label": "Sanity Supply",
-        "link": "https://endfield.wiki.gg/wiki/Sanity_Supply",
-        "info": "<t:1796731200:d> \u2192 <t:1797335940:d> (ends <t:1797335940:R>)"
-      },
-      {
         "label": "Caps! Shrooms! FUNGI!",
         "link": "https://endfield.wiki.gg/wiki/Caps!_Shrooms!_FUNGI!",
         "info": "<t:1795550400:d> \u2192 <t:1797969600:d> (ends <t:1797969600:R>)"
-      },
-      {
-        "label": "Array Building: Mend the Old Gash",
-        "link": "https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash",
-        "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
-        "label": "Roaming Wilderpaw",
-        "link": "https://endfield.wiki.gg/wiki/Roaming_Wilderpaw",
-        "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
-        "label": "I Dream of Honey Waffles",
-        "link": "https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles",
-        "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
         "label": "Lucky Carrot's Games of Wonder",
@@ -538,6 +508,21 @@
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
+        "label": "Array Building: Mend the Old Gash",
+        "link": "https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash",
+        "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
+        "label": "Roaming Wilderpaw",
+        "link": "https://endfield.wiki.gg/wiki/Roaming_Wilderpaw",
+        "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
+        "label": "I Dream of Honey Waffles",
+        "link": "https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles",
+        "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
         "label": "Endmin! Let's Sort the Prezzies!",
         "link": "https://endfield.wiki.gg/wiki/Endmin!_Let's_Sort_the_Prezzies!",
         "info": "<t:1797969600:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
@@ -548,16 +533,6 @@
     "last_updated": "endfield.wiki.gg",
     "items": [
       {
-        "label": "To Every Wish Adrift",
-        "link": "https://endfield.wiki.gg/wiki/To_Every_Wish_Adrift",
-        "info": "<t:1795550400:d> \u2192 <t:1797364799:d> (ends <t:1797364799:R>) \u00b7 Limited: Gilberta"
-      },
-      {
-        "label": "Arsenal: Floaty Traveler",
-        "link": "https://endfield.wiki.gg/wiki/Floaty_Traveler",
-        "info": "<t:1795550400:d> \u2192 <t:1797364799:d> (ends <t:1797364799:R>) \u00b7 Rate-up: Delivery Guaranteed"
-      },
-      {
         "label": "Arsenal: Seal of Jade",
         "link": "https://endfield.wiki.gg/wiki/Seal_of_Jade",
         "info": "<t:1792008000:d> \u2192 <t:1797451199:d> (ends <t:1797451199:R>) \u00b7 Rate-up: Jade Vessel"
@@ -566,6 +541,11 @@
         "label": "Anvil, Backpack, Plus A Pot o'Honey",
         "link": "https://endfield.wiki.gg/wiki/Anvil,_Backpack,_Plus_A_Pot_o'Honey",
         "info": "<t:1795550400:d> \u2192 <t:1797969599:d> (ends <t:1797969599:R>) \u00b7 Rate-up: Kay"
+      },
+      {
+        "label": "Arsenal: Scarlet Claws",
+        "link": "https://endfield.wiki.gg/wiki/Scarlet_Claws",
+        "info": "<t:1797364800:d> \u2192 <t:1799243999:d> (ends <t:1799243999:R>) \u00b7 Rate-up: Lupine Scarlet"
       },
       {
         "label": "Arsenal: Casual Roamer",
@@ -581,11 +561,6 @@
         "label": "Precious Scarlet",
         "link": "https://endfield.wiki.gg/wiki/Precious_Scarlet",
         "info": "<t:1797364800:d> \u2192 <t:1799265599:d> (ends <t:1799265599:R>) \u00b7 Limited: Rossi"
-      },
-      {
-        "label": "Arsenal: Scarlet Claws",
-        "link": "https://endfield.wiki.gg/wiki/Scarlet_Claws",
-        "info": "<t:1797364800:d> \u2192 <t:1799243999:d> (ends <t:1799243999:R>) \u00b7 Rate-up: Lupine Scarlet"
       }
     ]
   },
