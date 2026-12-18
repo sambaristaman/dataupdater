@@ -373,6 +373,11 @@
     "last_updated": "ennead.cc",
     "items": [
       {
+        "label": "A Study in Divergence",
+        "link": null,
+        "info": "<t:1797559200:d> \u2192 <t:1798401599:d> (ends <t:1798401599:R>)"
+      },
+      {
         "label": "The Forge Realm's Temper: Game of Wits",
         "link": null,
         "info": "<t:1797375600:d> \u2192 <t:1801004400:d> (ends <t:1801004400:R>)"
@@ -591,6 +596,11 @@
         "label": "Encryption Special",
         "link": "https://neverness-to-everness.fandom.com/wiki/Encryption_Special/2026-12-02",
         "info": "<t:1796180400:d> \u2192 <t:1797976799:d> (ends <t:1797976799:R>) \u00b7 S: Dotted Horizon"
+      },
+      {
+        "label": "Forsaken Path",
+        "link": "https://neverness-to-everness.fandom.com/wiki/Forsaken_Path/2026-12-02",
+        "info": "<t:1796180400:d> \u2192 <t:1797976799:d> (ends <t:1797976799:R>) \u00b7 S: Chaos"
       }
     ]
   },
@@ -613,6 +623,11 @@
         "info": "until <t:1800489540:d> (ends <t:1800489540:R>)"
       },
       {
+        "label": "Starfrost Wishes",
+        "link": "https://aniimo.com/en/newslist/detail/100386",
+        "info": "<t:1797602400:d> \u2192 <t:1800489540:d> (ends <t:1800489540:R>)"
+      },
+      {
         "label": "Overture of Singing Sea",
         "link": "https://aniimo.com/en/newslist/detail/100386",
         "info": "until <t:1800489540:d> (ends <t:1800489540:R>)"
@@ -621,11 +636,6 @@
         "label": "Legendary Aniimo: Tempestra",
         "link": "https://aniimo.com/en/newslist/detail/100386",
         "info": "<t:1797602400:d> \u2192 <t:1804161540:d> (ends <t:1804161540:R>)"
-      },
-      {
-        "label": "Starfrost Wishes",
-        "link": "https://aniimo.com/en/newslist/detail/100386",
-        "info": "<t:1797602400:d> \u2192 <t:1800489540:d> (ends <t:1800489540:R>)"
       }
     ]
   }
