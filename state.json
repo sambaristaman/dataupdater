@@ -400,38 +400,7 @@
   },
   "wuthering-waves::gacha": {
     "last_updated": "wutheringwaves.fandom.com",
-    "items": [
-      {
-        "label": "Voices on Azure Feathers",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1796263200:d> \u2192 <t:1797796740:d> (ends <t:1797796740:R>) \u00b7 5\u2605 Yangyang: Xuanling \u00b7 4\u2605 Baizhi, Danjin, Yuanwu"
-      },
-      {
-        "label": "Blessings From Dewy Winds",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1796263200:d> \u2192 <t:1797796740:d> (ends <t:1797796740:R>) \u00b7 5\u2605 Suisui \u00b7 4\u2605 Baizhi, Danjin, Yuanwu"
-      },
-      {
-        "label": "Thousand Futures Mirrored in Snow",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1796263200:d> \u2192 <t:1797796740:d> (ends <t:1797796740:R>) \u00b7 5\u2605 Hiyuki \u00b7 4\u2605 Baizhi, Danjin, Yuanwu"
-      },
-      {
-        "label": "Absolute Pulsation: Azure Oath",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1796263200:d> \u2192 <t:1797796740:d> (ends <t:1797796740:R>) \u00b7 5\u2605 Azure Oath \u00b7 4\u2605 Commando of Conviction, Hollow Mirage, Variation"
-      },
-      {
-        "label": "Absolute Pulsation: Firstlight's Herald",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1796263200:d> \u2192 <t:1797796740:d> (ends <t:1797796740:R>) \u00b7 5\u2605 Firstlight's Herald \u00b7 4\u2605 Commando of Conviction, Hollow Mirage, Variation"
-      },
-      {
-        "label": "Absolute Pulsation: Frostburn",
-        "link": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
-        "info": "<t:1796263200:d> \u2192 <t:1797796740:d> (ends <t:1797796740:R>) \u00b7 5\u2605 Frostburn \u00b7 4\u2605 Commando of Conviction, Hollow Mirage, Variation"
-      }
-    ]
+    "items": []
   },
   "honkai-star-rail::gacha": {
     "last_updated": "ennead.cc",
@@ -487,16 +456,6 @@
         "info": "<t:1795550400:d> \u2192 <t:1797969600:d> (ends <t:1797969600:R>)"
       },
       {
-        "label": "Season of Wariness",
-        "link": "https://endfield.wiki.gg/wiki/Season_of_Wariness",
-        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
-        "label": "Workers' Guards: Roll Call",
-        "link": "https://endfield.wiki.gg/wiki/Workers'_Guards:_Roll_Call",
-        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
         "label": "Lucky Carrot's Games of Wonder",
         "link": "https://endfield.wiki.gg/wiki/Lucky_Carrot's_Games_of_Wonder",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
@@ -504,6 +463,16 @@
       {
         "label": "RISE! MEGA ARENA!",
         "link": "https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!",
+        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
+        "label": "Season of Wariness",
+        "link": "https://endfield.wiki.gg/wiki/Season_of_Wariness",
+        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
+        "label": "Workers' Guards: Roll Call",
+        "link": "https://endfield.wiki.gg/wiki/Workers'_Guards:_Roll_Call",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
@@ -563,12 +532,12 @@
     "items": [
       {
         "label": "Tycoon's Deck",
-        "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
+        "link": "https://nte.perfectworld.com/en/article/news/gamebroad/20261130/265298.html",
         "info": "<t:1796180400:d> \u2192 <t:1797976740:d> (ends <t:1797976740:R>)"
       },
       {
         "label": "Magic Lucky Flip",
-        "link": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
+        "link": "https://nte.perfectworld.com/en/article/news/gamebroad/20261130/265298.html",
         "info": "<t:1796850000:d> \u2192 <t:1797976740:d> (ends <t:1797976740:R>)"
       }
     ]
