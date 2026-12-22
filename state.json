@@ -406,26 +406,6 @@
     "last_updated": "ennead.cc",
     "items": [
       {
-        "label": "Event Warp: Aeon \u2605 Aha",
-        "link": null,
-        "info": "<t:1794362400:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Aeon \u2605 Aha \u00b7 4\u2605 Asta, Lynx, Yukong"
-      },
-      {
-        "label": "Event Warp: Acheron, Dan Heng \u2022 Imbibitor Lunae, Jing Yuan",
-        "link": null,
-        "info": "<t:1796209200:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Acheron, Dan Heng \u2022 Imbibitor Lunae, Jing Yuan \u00b7 4\u2605 Asta, Lynx, Yukong"
-      },
-      {
-        "label": "Light Cone Warp: Upon the First Echo of \"Aha\"",
-        "link": null,
-        "info": "<t:1794362400:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Upon the First Echo of \"Aha\" \u00b7 4\u2605 Trend of the Universal Market, Geniuses' Repose, Shadowed by Night"
-      },
-      {
-        "label": "Light Cone Warp: Along the Passing Shore, Brighter Than the Sun, Before Dawn",
-        "link": null,
-        "info": "<t:1796209200:d> \u2192 <t:1797948000:d> (ends <t:1797948000:R>) \u00b7 5\u2605 Along the Passing Shore, Brighter Than the Sun, Before Dawn \u00b7 4\u2605 Trend of the Universal Market, Geniuses' Repose, Shadowed by Night"
-      },
-      {
         "label": "Event Warp: Ellen, Astra Yao",
         "link": null,
         "info": "<t:1797991200:d> \u2192 <t:1801425540:d> (ends <t:1801425540:R>) \u00b7 5\u2605 Ellen, Astra Yao \u00b7 4\u2605 Natasha, Pela, Hanya"
@@ -564,6 +544,26 @@
         "label": "Forsaken Path",
         "link": "https://neverness-to-everness.fandom.com/wiki/Forsaken_Path/2026-12-02",
         "info": "<t:1796180400:d> \u2192 <t:1797976799:d> (ends <t:1797976799:R>) \u00b7 S: Chaos"
+      },
+      {
+        "label": "The Lifeline",
+        "link": "https://neverness-to-everness.fandom.com/wiki/The_Lifeline/2026-12-23",
+        "info": "<t:1796180400:d> \u2192 <t:1797976799:d> (ends <t:1797976799:R>) \u00b7 S: Iroi"
+      },
+      {
+        "label": "Theory of Fluidity",
+        "link": "https://neverness-to-everness.fandom.com/wiki/Theory_of_Fluidity/2026-12-23",
+        "info": "<t:1797994800:d> \u2192 <t:1799791199:d> (ends <t:1799791199:R>) \u00b7 S: Nitsa"
+      },
+      {
+        "label": "Endgame Special",
+        "link": "https://neverness-to-everness.fandom.com/wiki/Endgame_Special/2026-12-23",
+        "info": "<t:1797994800:d> \u2192 <t:1799791199:d> (ends <t:1799791199:R>) \u00b7 S: e8=Q#"
+      },
+      {
+        "label": "Dreamgate Special",
+        "link": "https://neverness-to-everness.fandom.com/wiki/Dreamgate_Special/2026-12-23",
+        "info": "<t:1797994800:d> \u2192 <t:1799791199:d> (ends <t:1799791199:R>) \u00b7 S: The Wrong Gate"
       }
     ]
   },
