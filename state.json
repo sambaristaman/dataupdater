@@ -446,8 +446,8 @@
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "Array Building: Mend the Old Gash",
-        "link": "https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash",
+        "label": "I Dream of Honey Waffles",
+        "link": "https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles",
         "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
@@ -456,9 +456,29 @@
         "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "I Dream of Honey Waffles",
-        "link": "https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles",
+        "label": "Array Building: Mend the Old Gash",
+        "link": "https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash",
         "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
+        "label": "Sanity Supply",
+        "link": "https://endfield.wiki.gg/wiki/Sanity_Supply",
+        "info": "<t:1798632000:d> \u2192 <t:1799236740:d> (ends <t:1799236740:R>)"
+      },
+      {
+        "label": "Cretaceous Ark",
+        "link": "https://endfield.wiki.gg/wiki/Cretaceous_Ark",
+        "info": "<t:1799265600:d> \u2192 <t:1801080000:d> (ends <t:1801080000:R>)"
+      },
+      {
+        "label": "Till the End of Days",
+        "link": "https://endfield.wiki.gg/wiki/Till_the_End_of_Days",
+        "info": "from <t:1799265600:d>"
+      },
+      {
+        "label": "Weekly Routine: Weekly Travelogue",
+        "link": "https://endfield.wiki.gg/wiki/Weekly_Routine:_Weekly_Travelogue",
+        "info": "<t:1799582400:d> \u2192 <t:1803211200:d> (ends <t:1803211200:R>)"
       }
     ]
   },
