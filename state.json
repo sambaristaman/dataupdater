@@ -275,6 +275,11 @@
         "label": "Containment Starts With a Roll",
         "link": null,
         "info": "<t:1799838000:d> \u2192 <t:1801425599:d> (ends <t:1801425599:R>)"
+      },
+      {
+        "label": "Ready to Move Out",
+        "link": null,
+        "info": "<t:1800448200:d> \u2192 <t:1801425599:d> (ends <t:1801425599:R>)"
       }
     ]
   },
@@ -421,18 +426,23 @@
     "last_updated": "endfield.wiki.gg",
     "items": [
       {
+        "label": "Sanity Supply",
+        "link": "https://endfield.wiki.gg/wiki/Sanity_Supply",
+        "info": "<t:1798632000:d> \u2192 <t:1799236740:d> (ends <t:1799236740:R>)"
+      },
+      {
         "label": "Endmin! Let's Sort the Prezzies!",
         "link": "https://endfield.wiki.gg/wiki/Endmin!_Let's_Sort_the_Prezzies!",
         "info": "<t:1797969600:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "Lucky Carrot's Games of Wonder",
-        "link": "https://endfield.wiki.gg/wiki/Lucky_Carrot's_Games_of_Wonder",
+        "label": "RISE! MEGA ARENA!",
+        "link": "https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "RISE! MEGA ARENA!",
-        "link": "https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!",
+        "label": "Workers' Guards: Roll Call",
+        "link": "https://endfield.wiki.gg/wiki/Workers'_Guards:_Roll_Call",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
@@ -441,8 +451,8 @@
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "Workers' Guards: Roll Call",
-        "link": "https://endfield.wiki.gg/wiki/Workers'_Guards:_Roll_Call",
+        "label": "Lucky Carrot's Games of Wonder",
+        "link": "https://endfield.wiki.gg/wiki/Lucky_Carrot's_Games_of_Wonder",
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
@@ -461,9 +471,9 @@
         "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "Sanity Supply",
-        "link": "https://endfield.wiki.gg/wiki/Sanity_Supply",
-        "info": "<t:1798632000:d> \u2192 <t:1799236740:d> (ends <t:1799236740:R>)"
+        "label": "Pallid Anomaly",
+        "link": "https://endfield.wiki.gg/wiki/Pallid_Anomaly",
+        "info": "<t:1798660800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
         "label": "Cretaceous Ark",
