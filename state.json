@@ -352,6 +352,11 @@
     "last_updated": "ennead.cc",
     "items": [
       {
+        "label": "The Wind's Refrain, the Flower's Name",
+        "link": null,
+        "info": "<t:1798682400:d> \u2192 <t:1800215999:d> (ends <t:1800215999:R>)"
+      },
+      {
         "label": "Stygian Onslaught",
         "link": null,
         "info": "<t:1797991200:d> \u2192 <t:1800907199:d> (ends <t:1800907199:R>)"
@@ -431,9 +436,19 @@
         "info": "<t:1798632000:d> \u2192 <t:1799236740:d> (ends <t:1799236740:R>)"
       },
       {
+        "label": "Pallid Anomaly",
+        "link": "https://endfield.wiki.gg/wiki/Pallid_Anomaly",
+        "info": "<t:1798660800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
         "label": "Endmin! Let's Sort the Prezzies!",
         "link": "https://endfield.wiki.gg/wiki/Endmin!_Let's_Sort_the_Prezzies!",
         "info": "<t:1797969600:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+      },
+      {
+        "label": "Lucky Carrot's Games of Wonder",
+        "link": "https://endfield.wiki.gg/wiki/Lucky_Carrot's_Games_of_Wonder",
+        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
         "label": "RISE! MEGA ARENA!",
@@ -451,29 +466,19 @@
         "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "Lucky Carrot's Games of Wonder",
-        "link": "https://endfield.wiki.gg/wiki/Lucky_Carrot's_Games_of_Wonder",
-        "info": "<t:1797364800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
-        "label": "I Dream of Honey Waffles",
-        "link": "https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles",
-        "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
-        "label": "Roaming Wilderpaw",
-        "link": "https://endfield.wiki.gg/wiki/Roaming_Wilderpaw",
-        "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
-      },
-      {
         "label": "Array Building: Mend the Old Gash",
         "link": "https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash",
         "info": "<t:1795550400:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
       },
       {
-        "label": "Pallid Anomaly",
-        "link": "https://endfield.wiki.gg/wiki/Pallid_Anomaly",
-        "info": "<t:1798660800:d> \u2192 <t:1799244000:d> (ends <t:1799244000:R>)"
+        "label": "Anniversary Monthly Pass",
+        "link": "https://endfield.wiki.gg/wiki/Anniversary_Monthly_Pass",
+        "info": "<t:1798315200:d> \u2192 <t:1801396800:d> (ends <t:1801396800:R>)"
+      },
+      {
+        "label": "Till the End of Days",
+        "link": "https://endfield.wiki.gg/wiki/Till_the_End_of_Days",
+        "info": "from <t:1799265600:d>"
       },
       {
         "label": "Cretaceous Ark",
@@ -481,9 +486,9 @@
         "info": "<t:1799265600:d> \u2192 <t:1801080000:d> (ends <t:1801080000:R>)"
       },
       {
-        "label": "Till the End of Days",
-        "link": "https://endfield.wiki.gg/wiki/Till_the_End_of_Days",
-        "info": "from <t:1799265600:d>"
+        "label": "Blood Unbound",
+        "link": "https://endfield.wiki.gg/wiki/Blood_Unbound",
+        "info": "<t:1799265600:d> \u2192 <t:1801079940:d> (ends <t:1801079940:R>)"
       },
       {
         "label": "Weekly Routine: Weekly Travelogue",
