@@ -13,7 +13,10 @@
   "genshin-impact::gacha": "1476195480491786364",
   "wuthering-waves::gacha": "1577619004317507664",
   "honkai-star-rail::gacha": "1525136896316014703",
-  "arknights-endfield::events": "1567247763954077809",
+  "arknights-endfield::events": [
+    "1588635110473736293",
+    "1588635111627296819"
+  ],
   "arknights-endfield::gacha": "1517176536724275385",
   "nte::events": "1562122145470087220",
   "nte::gacha": "1562122148787650617",

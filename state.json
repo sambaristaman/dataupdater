@@ -494,27 +494,17 @@
         "label": "Weekly Routine: Weekly Travelogue",
         "link": "https://endfield.wiki.gg/wiki/Weekly_Routine:_Weekly_Travelogue",
         "info": "<t:1799582400:d> \u2192 <t:1803211200:d> (ends <t:1803211200:R>)"
+      },
+      {
+        "label": "Footprints of Our Journey",
+        "link": "https://endfield.wiki.gg/wiki/Footprints_of_Our_Journey",
+        "info": "from <t:1800561600:d>"
       }
     ]
   },
   "arknights-endfield::gacha": {
     "last_updated": "endfield.wiki.gg",
     "items": [
-      {
-        "label": "Arsenal: Scarlet Claws",
-        "link": "https://endfield.wiki.gg/wiki/Scarlet_Claws",
-        "info": "<t:1797364800:d> \u2192 <t:1799243999:d> (ends <t:1799243999:R>) \u00b7 Rate-up: Lupine Scarlet"
-      },
-      {
-        "label": "Arsenal: Casual Roamer",
-        "link": "https://endfield.wiki.gg/wiki/Casual_Roamer",
-        "info": "<t:1795550400:d> \u2192 <t:1799243999:d> (ends <t:1799243999:R>) \u00b7 Rate-up: Sweet Deal"
-      },
-      {
-        "label": "Arsenal: Moongleam",
-        "link": "https://endfield.wiki.gg/wiki/Moongleam",
-        "info": "<t:1793822400:d> \u2192 <t:1799243999:d> (ends <t:1799243999:R>) \u00b7 Rate-up: Lunar Calling"
-      },
       {
         "label": "Precious Scarlet",
         "link": "https://endfield.wiki.gg/wiki/Precious_Scarlet",
